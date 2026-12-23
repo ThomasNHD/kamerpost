@@ -5,7 +5,7 @@ from pypdf import PdfReader
 from docx import Document
 
 # Pas dit gerust aan
-TERMEN = ["Zaandam", "Zaanstad", "Purmerend", Edam-Volendam, Oostzaan, Landsmeer, Wormerland, Waterland]
+TERMEN = ["Zaandam", "Zaanstad", "Purmerend", "Edam-Volendam", "Oostzaan", "Landsmeer", "Wormerland", "Waterland"]
 START = dt.date(2026, 12, 16)  # oudere brieven worden overgeslagen
 OVERLAP_DAGEN = 21       # later publicaties alsnog meenemen
 
