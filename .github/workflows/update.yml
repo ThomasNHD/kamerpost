@@ -1,7 +1,7 @@
 name: Automatische Kamerpost
 on:
   schedule:
-    - cron: "17 */6 * * *"   # elke 6 uur (tijd in UTC)
+    - cron: "17 * * * *"   # elk uur
   workflow_dispatch:
 permissions:
   contents: write
